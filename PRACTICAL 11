@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Types Demo</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    h2 { color: darkgreen; font-family: Georgia, serif; font-size: 1.8em; }
+    .internal-box { background-color: #e8f5e9; padding: 10px; border: 1px solid green; }
+    #special { color: #ff5722; text-transform: uppercase; letter-spacing: 2px; }
+  </style>
+</head>
+<body>
+  <h1>CSS Demonstration</h1>
+
+  <!-- Inline CSS -->
+  <p style="color: blue; font-size: 20px; text-align: center;">This paragraph uses inline CSS.</p>
+
+  <h2>Internal CSS Heading</h2>
+  <div class="internal-box">
+    <p id="special">This text is styled by an ID selector (internal CSS).</p>
+  </div>
+
+  <h3>External CSS Section</h3>
+  <p class="external-text">Styled from style.css using a class selector, rem units, and typography.</p>
+  <ul>
+    <li>Item one</li>
+    <li>Item two</li>
+  </ul>
+</body>
+</html>
