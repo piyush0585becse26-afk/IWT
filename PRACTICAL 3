@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Department of Computer Science</title>
+</head>
+<body>
+  <header>
+    <h1>Department of Computer Science</h1>
+  </header>
+
+  <nav>
+    <a href="#about">About</a> |
+    <a href="#news">News</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About the Department</h2>
+    <p>We offer undergraduate and postgraduate programs in computing.</p>
+  </section>
+
+  <section id="news">
+    <h2>Latest News</h2>
+    <article>
+      <h3>Hackathon 2026</h3>
+      <p>Our students won first prize at the national hackathon.</p>
+    </article>
+    <article>
+      <h3>New AI Lab Inaugurated</h3>
+      <p>The department opened a state-of-the-art AI laboratory.</p>
+    </article>
+  </section>
+
+  <aside>
+    <h3>Quick Links</h3>
+    <ul>
+      <li><a href="#">Syllabus</a></li>
+      <li><a href="#">Faculty</a></li>
+    </ul>
+  </aside>
+
+  <footer id="contact">
+    <p>&copy; 2026 Department of Computer Science | Email: cs@college.edu</p>
+  </footer>
+</body>
+</html>
