@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Student Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #222; }
+    header { background: #1a3c6e; color: #fff; padding: 15px 20px; }
+    nav { background: #234e8f; display: flex; flex-wrap: wrap; }
+    nav a { color: #fff; padding: 12px 20px; text-decoration: none; }
+    nav a:hover, nav a.active { background: #1a3c6e; }
+    main { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+    section { background: #fff; padding: 20px; margin-bottom: 20px; border-radius: 8px;
+              box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+    label { display: block; margin: 10px 0 4px; font-weight: bold; }
+    input, textarea, select { width: 100%; padding: 10px; border: 1px solid #aaa; border-radius: 4px; }
+    input:focus, textarea:focus { outline: 3px solid #8ab4f8; }
+    .btn { background: #1a3c6e; color: #fff; border: none; padding: 10px 20px;
+           border-radius: 4px; cursor: pointer; margin-top: 12px; }
+    .btn:hover { background: #12294d; }
+    .btn.secondary { background: #777; }
+    .msg { padding: 12px; border-radius: 4px; margin-bottom: 12px; }
+    .success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+    .error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+    .info { background: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }
+    footer { text-align: center; padding: 15px; background: #ddd; }
+  </style>
+</head>
+<body>
+  <header><h1>College Student Portal</h1></header>
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#results">Results</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h2>Welcome</h2>
+      <div class="msg info">Semester exams begin on 15 December. Check your timetable.</div>
+      <p>Use the menu above to access courses, results, and feedback.</p>
+      <button class="btn">View Timetable</button>
+      <button class="btn secondary">Download Syllabus</button>
+    </section>
+
+    <section id="courses">
+      <h2>Courses</h2>
+      <ul>
+        <li>Web Technologies</li>
+        <li>Database Systems</li>
+        <li>Operating Systems</li>
+      </ul>
+    </section>
+
+    <section id="results">
+      <h2>Results</h2>
+      <p>Your results will appear here once published.</p>
+    </section>
+
+    <section id="feedback">
+      <h2>Feedback</h2>
+      <div id="message"></div>
+      <form id="fbForm">
+        <label for="fname">Name</label>
+        <input type="text" id="fname" required placeholder="Enter your name">
+        <label for="fcat">Category</label>
+        <select id="fcat">
+          <option>Academics</option>
+          <option>Facilities</option>
+          <option>Other</option>
+        </select>
+        <label for="fmsg">Your Feedback</label>
+        <textarea id="fmsg" rows="4" required></textarea>
+        <button type="submit" class="btn">Submit</button>
+        <button type="reset" class="btn secondary">Clear</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 XYZ College</footer>
+
+  <script>
+    document.getElementById("fbForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var m = document.getElementById("message");
+      var text = document.getElementById("fmsg").value.trim();
+      if (text.length < 10) {
+        m.innerHTML = '<div class="msg error">Please write at least 10 characters.</div>';
+      } else {
+        m.innerHTML = '<div class="msg success">Thank you! Your feedback was submitted.</div>';
+        this.reset();
+      }
+    });
+  </script>
+</body>
+</html>
