@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-classes and Pseudo-elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; }
+
+    /* ---------- Pseudo-classes ---------- */
+    a:link { color: blue; }
+    a:visited { color: purple; }
+    a:hover { color: red; text-decoration: underline; }
+    a:active { color: orange; }
+
+    input:focus { background: #e3f2fd; border: 2px solid #1976d2; outline: none; }
+    input:required { border-left: 5px solid red; }
+    input:valid { border-color: green; }
+
+    li:first-child { font-weight: bold; color: darkgreen; }
+    li:last-child { color: crimson; }
+    li:nth-child(odd) { background: #f1f8e9; }
+    li:nth-child(even) { background: #e8eaf6; }
+    li:not(:last-child) { border-bottom: 1px dashed #999; }
+
+    button:hover { background: #ff9800; transform: scale(1.05); }
+    button:disabled { background: #ccc; cursor: not-allowed; }
+    button { padding: 8px 16px; transition: .3s; }
+
+    /* ---------- Pseudo-elements ---------- */
+    h1::before { content: "★ "; color: gold; }
+    h1::after  { content: " ★"; color: gold; }
+
+    .required-label::after { content: " *"; color: red; }
+
+    a[href^="http"]::after { content: " ↗"; font-size: 12px; }
+
+    p::first-letter { font-size: 2.5em; color: #6a1b9a; float: left; margin-right: 6px; }
+    p::first-line { font-weight: bold; }
+    p::selection { background: yellow; color: black; }
+
+    .quote::before { content: "\201C"; font-size: 2em; color: #888; }
+    .quote::after  { content: "\201D"; font-size: 2em; color: #888; }
+
+    .tooltip { position: relative; cursor: help; border-bottom: 1px dotted #000; }
+    .tooltip::after {
+      content: attr(data-tip);
+      position: absolute; left: 0; top: 130%;
+      background: #333; color: #fff; padding: 5px 10px; border-radius: 4px;
+      white-space: nowrap; opacity: 0; transition: .3s;
+    }
+    .tooltip:hover::after { opacity: 1; }
+  </style>
+</head>
+<body>
+  <h1>Pseudo Demo</h1>
+
+  <p>This paragraph shows first-letter, first-line, and selection pseudo-elements. Try selecting this text with your mouse to see the highlight color change.</p>
+
+  <p class="quote">Design is not just what it looks like; it is how it works.</p>
+
+  <h3>Links</h3>
+  <a href="https://example.com">External link (arrow added with ::after)</a><br>
+  <a href="#top">Internal link</a>
+
+  <h3>List (nth-child)</h3>
+  <ul>
+    <li>Item one</li>
+    <li>Item two</li>
+    <li>Item three</li>
+    <li>Item four</li>
+  </ul>
+
+  <h3>Form</h3>
+  <label class="required-label">Name</label>
+  <input type="text" required>
+  <button>Hover me</button>
+  <button disabled>Disabled</button>
+
+  <h3>Tooltip</h3>
+  <span class="tooltip" data-tip="Hypertext Markup Language">HTML</span>
+</body>
+</html>
