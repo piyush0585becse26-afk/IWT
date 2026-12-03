@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible College Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #111; background: #fff; margin: 0; }
+    .skip-link { position: absolute; left: -999px; background: #000; color: #fff; padding: 8px; }
+    .skip-link:focus { left: 10px; top: 10px; }
+    header, footer { background: #003366; color: #fff; padding: 15px; }
+    nav ul { list-style: none; display: flex; gap: 15px; padding: 0; margin: 0; flex-wrap: wrap; }
+    nav a { color: #fff; padding: 8px; display: inline-block; }
+    a:focus, button:focus, input:focus, select:focus, textarea:focus {
+      outline: 3px solid #ffbf00; outline-offset: 2px;
+    }
+    main { padding: 20px; max-width: 800px; margin: auto; }
+    fieldset { margin-bottom: 15px; border: 1px solid #555; }
+    label { display: block; margin-top: 8px; }
+    input[type="text"], input[type="email"], textarea { width: 100%; padding: 8px; border: 2px solid #333; }
+    button { background: #003366; color: #fff; padding: 10px 18px; border: 2px solid #003366;
+             font-size: 1rem; cursor: pointer; }
+    .required { color: #b00020; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner">
+    <h1>XYZ College</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Campus</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About Us</h2>
+      <p>XYZ College is committed to inclusive education for every student.</p>
+    </section>
+
+    <section id="gallery" aria-labelledby="gal-h">
+      <h2 id="gal-h">Campus Gallery</h2>
+      <figure>
+        <img src="library.jpg" alt="Students reading books inside the bright college library" width="400">
+        <figcaption>The central library</figcaption>
+      </figure>
+      <img src="divider.png" alt="" role="presentation">
+    </section>
+
+    <section id="contact" aria-labelledby="con-h">
+      <h2 id="con-h">Contact Form</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Details</legend>
+          <label for="n">Name <span class="required" aria-hidden="true">*</span></label>
+          <input type="text" id="n" name="name" required aria-required="true" autocomplete="name">
+
+          <label for="e">Email <span class="required" aria-hidden="true">*</span></label>
+          <input type="email" id="e" name="email" required aria-required="true"
+                 aria-describedby="e-help" autocomplete="email">
+          <small id="e-help">We will only use this to reply to you.</small>
+
+          <label for="m">Message</label>
+          <textarea id="m" name="message" rows="4"></textarea>
+        </fieldset>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2026 XYZ College</p>
+  </footer>
+</body>
+</html>
