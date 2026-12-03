@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Cards - Box Model</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #eceff1; margin: 0; padding: 20px; }
+    .container { display: flex; flex-wrap: wrap; }
+    .card {
+      width: 250px;
+      height: 340px;
+      margin: 15px;
+      padding: 15px;
+      border: 2px solid #455a64;
+      border-radius: 10px;
+      background-color: #ffffff;
+      box-shadow: 0 3px 8px rgba(0,0,0,.2);
+    }
+    .card img { width: 100%; height: 150px; object-fit: cover; border-radius: 6px; }
+    .card h3 { margin: 10px 0 5px; }
+    .card p { margin: 0 0 10px; color: #555; font-size: 14px; }
+    .price { font-size: 20px; font-weight: bold; color: #d84315; }
+    .card button { padding: 8px 14px; background: #455a64; color: #fff; border: none; border-radius: 4px; }
+
+    /* Compare box-sizing */
+    .demo-content-box { box-sizing: content-box; width: 250px; padding: 20px; border: 5px solid red; background: #ffe0e0; margin: 15px; }
+    .demo-border-box  { box-sizing: border-box;  width: 250px; padding: 20px; border: 5px solid green; background: #e0ffe0; margin: 15px; }
+  </style>
+</head>
+<body>
+  <h1>Product Cards</h1>
+  <div class="container">
+    <div class="card">
+      <img src="https://via.placeholder.com/250x150" alt="Headphones">
+      <h3>Headphones</h3>
+      <p>Wireless, noise cancelling, 20-hour battery.</p>
+      <div class="price">&#8377;1,999</div>
+      <button>Buy Now</button>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/250x150" alt="Smart watch">
+      <h3>Smart Watch</h3>
+      <p>Fitness tracking with heart rate monitor.</p>
+      <div class="price">&#8377;2,499</div>
+      <button>Buy Now</button>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/250x150" alt="Backpack">
+      <h3>Backpack</h3>
+      <p>Water-resistant with laptop compartment.</p>
+      <div class="price">&#8377;899</div>
+      <button>Buy Now</button>
+    </div>
+  </div>
+
+  <h2>box-sizing comparison</h2>
+  <div class="demo-content-box">content-box: total width = 250 + 40 + 10 = 300px</div>
+  <div class="demo-border-box">border-box: total width stays 250px</div>
+</body>
+</html>
