@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily News Portal</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 100%; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f2f2f2; }
+
+    header {
+      background: #b71c1c; color: #fff;
+      height: 12vh; min-height: 70px;           /* viewport unit */
+      display: flex; align-items: center; justify-content: center;
+    }
+    header h1 { font-size: 2.2rem; }            /* relative unit */
+
+    .hero {
+      height: 40vh;                             /* viewport height */
+      background: #333; color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 5vw;                           /* viewport width */
+      text-align: center; padding: 1em;
+    }
+
+    .layout { display: grid; grid-template-columns: 3fr 1fr; gap: 1.5em; padding: 1.5em; }
+    .news article { background: #fff; padding: 1em; margin-bottom: 1em; border-radius: .5em; }
+    .news h2 { font-size: 1.4em; margin-bottom: .4em; }
+    .sidebar { background: #fff; padding: 1em; border-radius: .5em; }
+    footer { background: #222; color: #fff; text-align: center; padding: 1em; }
+
+    /* Tablet */
+    @media (max-width: 992px) {
+      .layout { grid-template-columns: 2fr 1fr; padding: 1em; }
+      .hero { font-size: 6vw; }
+    }
+    /* Mobile */
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.5rem; }
+      .layout { grid-template-columns: 1fr; }
+      .hero { height: 30vh; font-size: 7vw; }
+    }
+    /* Large desktop */
+    @media (min-width: 1400px) {
+      .layout { max-width: 1300px; margin: auto; }
+    }
+    /* Orientation / print */
+    @media (orientation: landscape) and (max-height: 500px) {
+      .hero { height: 50vh; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Daily News</h1></header>
+  <div class="hero">Breaking: Responsive Design Takes Over the Web</div>
+
+  <div class="layout">
+    <main class="news">
+      <article>
+        <h2>Tech: New AI Lab Opens</h2>
+        <p>A leading university inaugurated a new AI research facility today.</p>
+      </article>
+      <article>
+        <h2>Sports: College Team Wins Finals</h2>
+        <p>The cricket team clinched the inter-college trophy in a thrilling match.</p>
+      </article>
+      <article>
+        <h2>Education: Exam Dates Announced</h2>
+        <p>The university released the schedule for the upcoming semester exams.</p>
+      </article>
+    </main>
+    <aside class="sidebar">
+      <h3>Trending</h3>
+      <ul>
+        <li>Web Development</li>
+        <li>Cloud Computing</li>
+        <li>Cyber Security</li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer>&copy; 2026 Daily News</footer>
+</body>
+</html>
