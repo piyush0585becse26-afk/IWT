@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course Information</title>
+</head>
+<body>
+  <nav>
+    <a href="#overview">Overview</a> |
+    <a href="#subjects">Subjects</a> |
+    <a href="#timetable">Timetable</a> |
+    <a href="https://www.example.com" target="_blank">College Website</a>
+  </nav>
+
+  <h1 id="overview">B.Tech Computer Science</h1>
+
+  <h2>Steps to Admission (Ordered List)</h2>
+  <ol>
+    <li>Fill the application form</li>
+    <li>Upload documents</li>
+    <li>Pay the fee</li>
+    <li>Attend counselling</li>
+  </ol>
+
+  <h2 id="subjects">Subjects (Nested Lists)</h2>
+  <ul>
+    <li>Semester 1
+      <ul>
+        <li>Mathematics</li>
+        <li>Physics</li>
+      </ul>
+    </li>
+    <li>Semester 2
+      <ul>
+        <li>Programming in C</li>
+        <li>Web Technologies
+          <ol>
+            <li>HTML</li>
+            <li>CSS</li>
+          </ol>
+        </li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2 id="timetable">Timetable (Table)</h2>
+  <table border="1" cellpadding="8" cellspacing="0">
+    <caption>Weekly Timetable</caption>
+    <thead>
+      <tr><th>Day</th><th>9-10</th><th>10-11</th><th>11-12</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Monday</td><td>Maths</td><td>Physics</td><td>C Lab</td></tr>
+      <tr><td>Tuesday</td><td>Web Tech</td><td>Maths</td><td rowspan="2">Seminar</td></tr>
+      <tr><td>Wednesday</td><td colspan="2">Web Lab</td></tr>
+    </tbody>
+  </table>
+  <p><a href="#overview">Back to top</a></p>
+</body>
+</html>
