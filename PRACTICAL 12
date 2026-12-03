@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - Selectors</title>
+  <style>
+    /* Element selector */
+    p { color: gray; font-size: 16px; }
+
+    /* Class selector */
+    .info { color: navy; }
+
+    /* ID selector */
+    #name { color: crimson; font-size: 28px; }
+
+    /* Attribute selectors */
+    a[target="_blank"] { color: green; }
+    input[type="text"] { border: 2px solid teal; padding: 5px; }
+
+    /* Combined / descendant / child / group selectors */
+    .card p { background: #fff3cd; padding: 6px; }
+    .card > h3 { border-bottom: 2px solid orange; }
+    h2, h3 { font-family: Verdana, sans-serif; }
+    p.info.highlight { font-weight: bold; }
+
+    /* Specificity demo: element (0,0,1) < class (0,1,0) < id (1,0,0) */
+    #demo { color: purple; }          /* wins (ID) */
+    .demo-class { color: orange; }
+    p { color: gray; }
+
+    /* Inheritance */
+    .profile { font-family: Georgia, serif; color: #222; border: 1px solid #999; padding: 15px; }
+    .profile .no-inherit { border: none; }   /* border is not inherited */
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <h1 id="name">Rahul Sharma</h1>
+    <p>Basic paragraph (element selector).</p>
+    <p class="info">Course: B.Tech CSE (class selector)</p>
+    <p class="info highlight">Roll No: 2026001 (combined class selector)</p>
+
+    <div class="card">
+      <h3>Skills</h3>
+      <p>HTML, CSS, JavaScript</p>
+    </div>
+
+    <p id="demo" class="demo-class">Specificity: ID overrides class and element, so this is purple.</p>
+
+    <p>Attribute selector: <a href="https://example.com" target="_blank">Open link</a></p>
+    <form>
+      <input type="text" placeholder="Attribute selector input">
+    </form>
+
+    <p class="no-inherit">This paragraph inherits font and color from .profile.</p>
+  </div>
+</body>
+</html>
