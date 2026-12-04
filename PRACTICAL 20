@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Fest 2026</title>
+  <meta name="description" content="Annual college fest with music, sports and tech events.">
+
+  <!-- Speed: connect early, load critical CSS first -->
+  <link rel="preload" href="style.min.css" as="style">
+  <link rel="stylesheet" href="style.min.css">
+
+  <!-- Inline critical CSS for faster first paint -->
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+    .hero { min-height: 40vh; background: #1a3c6e; color: #fff; display: grid; place-items: center; }
+  </style>
+</head>
+<body>
+  <header class="hero"><h1>Annual Fest 2026</h1></header>
+
+  <main>
+    <!-- Responsive image: modern format, multiple sizes, fallback -->
+    <picture>
+      <source type="image/webp"
+              srcset="images/banner-400.webp 400w, images/banner-800.webp 800w, images/banner-1200.webp 1200w"
+              sizes="(max-width: 600px) 100vw, 800px">
+      <img src="images/banner-800.jpg" alt="Students performing on the main stage"
+           width="800" height="450" fetchpriority="high">
+    </picture>
+
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <!-- Below-the-fold images load only when needed -->
+      <img src="images/g1.webp" alt="Dance competition" width="300" height="200" loading="lazy">
+      <img src="images/g2.webp" alt="Robotics contest" width="300" height="200" loading="lazy">
+      <img src="images/g3.webp" alt="Music night" width="300" height="200" loading="lazy">
+    </div>
+
+    <h2>Highlights Video</h2>
+    <!-- preload="none" avoids downloading the video until played -->
+    <video controls preload="none" poster="images/video-poster.webp" width="640" height="360">
+      <source src="media/highlights.webm" type="video/webm">
+      <source src="media/highlights.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+  </main>
+
+  <footer><p>&copy; 2026 XYZ College</p></footer>
+
+  <!-- defer so scripts don't block rendering -->
+  <script src="script.min.js" defer></script>
+</body>
+</html>
