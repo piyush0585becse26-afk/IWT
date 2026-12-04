@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>XYZ College
+<link rel="stylesheet" href="styles.css">
+<style>
+.container { width: 900px margin: auto; }
+.header { background-color: #1a3c6e; colour: white; padding: 15px; }
+.nav a { color: white; padding 10px; text-decoration: none; }
+.nav li { display: inline }
+.box { float: left; width: 50%; padding: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header"><h1>XYZ College</h2></div>
+  <ul class="nav">
+    <li><a href="about.htm">About</li></a>
+    <li><a href="#contct">Contact</a></li>
+  </ul>
+  <img src="campus.jpg">
+  <div class="box"><p>Courses offered<p>Admissions open</div>
+  <div class="box"><p>Facilities</p></div>
+  <div id="contact"><h2>Contact</h2></div>
+</div>
+</body>
+</html>
