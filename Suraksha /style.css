@@ -1,0 +1,414 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #F6F3FA;
+    color: #1E1433;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    line-height: 1.2;
+    margin: 0;
+}
+
+a {
+    color: inherit;
+}
+
+.wrap {
+    max-width: 1080px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 60px 0;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.lead {
+    color: #5B5073;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+/* Navigation */
+
+header {
+    position: sticky;
+    top: 0;
+    background: #F6F3FA;
+    border-bottom: 1px solid #CFC3E4;
+}
+
+header .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #4B2A7B;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #C8340A;
+}
+
+/* Hero section */
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 55px 0;
+}
+
+.hero > div {
+    flex: 1;
+}
+
+.hero h1 {
+    font-size: 58px;
+    font-weight: bold;
+}
+
+.hero h1 b {
+    color: #C8340A;
+}
+
+.hero p {
+    color: #5B5073;
+    margin: 20px 0 28px;
+}
+
+.btn {
+    display: inline-block;
+    background: #C8340A;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #A52B09;
+}
+
+.btn.ghost {
+    background: transparent;
+    color: #1E1433;
+    border: 2px solid #4B2A7B;
+    margin-left: 8px;
+}
+
+/* Emergency helplines */
+
+.dial {
+    background: #4B2A7B;
+    color: white;
+    border-radius: 20px;
+    padding: 12px 24px;
+}
+
+.dial a {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    text-decoration: none;
+    padding: 14px 0;
+    border-bottom: 1px solid #806A9C;
+}
+
+.dial a:last-child {
+    border: none;
+}
+
+.dial strong {
+    font-size: 32px;
+    min-width: 90px;
+}
+
+.dial span {
+    font-size: 15px;
+}
+
+.dial a:hover {
+    text-decoration: underline;
+}
+
+/* Facts section */
+
+.facts {
+    background: #E4DAF2;
+    padding: 28px 0;
+}
+
+.facts .wrap {
+    display: flex;
+    gap: 24px;
+}
+
+.facts .wrap > * {
+    flex: 1;
+}
+
+.facts p {
+    margin: 0;
+    font-size: 15px;
+    color: #5B5073;
+}
+
+.facts b {
+    display: block;
+    font-size: 20px;
+    color: #1E1433;
+}
+
+/* Rights section */
+
+.rights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.right {
+    background: white;
+    border-left: 6px solid #4B2A7B;
+    padding: 20px;
+    border-radius: 0 14px 14px 0;
+    width: 48%;
+}
+
+.right:nth-child(3n) {
+    border-color: #C8340A;
+}
+
+.right h3 {
+    font-size: 21px;
+    margin-bottom: 6px;
+}
+
+.right p {
+    margin: 0;
+    color: #5B5073;
+    font-size: 16px;
+}
+
+/* Safety tips tabs */
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tabs > input {
+    display: none;
+}
+
+.tabs > label {
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 2px solid #4B2A7B;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tabs > input:checked + label {
+    background: #4B2A7B;
+    color: white;
+}
+
+.panel {
+    display: none;
+    width: 100%;
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    margin-top: 12px;
+}
+
+.panel ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.panel li {
+    margin-bottom: 10px;
+}
+
+#t1:checked ~ .p1,
+#t2:checked ~ .p2,
+#t3:checked ~ .p3,
+#t4:checked ~ .p4 {
+    display: block;
+}
+
+/* Checklist and report form */
+
+.two {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.two > div {
+    flex: 1;
+}
+
+.chk {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 12px 0;
+    border-bottom: 1px solid #CFC3E4;
+    cursor: pointer;
+}
+
+.chk input {
+    width: 22px;
+    height: 22px;
+}
+
+.chk input:checked + span {
+    text-decoration: line-through;
+    color: #5B5073;
+}
+
+form {
+    background: white;
+    padding: 24px;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+label.f {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+input[type="text"],
+select,
+textarea {
+    font: inherit;
+    padding: 11px;
+    border-radius: 10px;
+    border: 1px solid #CFC3E4;
+    background: #F6F3FA;
+    color: #1E1433;
+    width: 100%;
+}
+
+textarea {
+    min-height: 110px;
+}
+
+.note {
+    font-size: 14px;
+    color: #5B5073;
+}
+
+#thanks {
+    display: none;
+    background: #E4DAF2;
+    border-left: 6px solid #C8340A;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-top: 14px;
+}
+
+#thanks:target {
+    display: block;
+}
+
+/* Footer */
+
+footer {
+    border-top: 1px solid #CFC3E4;
+    padding: 32px 0 60px;
+    color: #5B5073;
+    font-size: 15px;
+}
+
+/* SOS button */
+
+.sos {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    background: #C8340A;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 30px;
+}
+
+/* Responsive design */
+
+@media (max-width: 780px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .two {
+        flex-direction: column;
+    }
+
+    .facts .wrap {
+        flex-direction: column;
+    }
+
+    .rights {
+        flex-direction: column;
+    }
+
+    .right {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .btn.ghost {
+        margin: 10px 0 0;
+    }
+}
